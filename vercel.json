@@ -1,0 +1,6 @@
+{
+  "buildCommand": "echo done",
+  "outputDirectory": "public",
+  "installCommand": "npm install",
+  "framework": null
+}
